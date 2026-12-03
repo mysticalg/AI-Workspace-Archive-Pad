@@ -65,3 +65,5 @@ Live parser QA environment overrides:
 - Website changes under `website/` now redeploy automatically via `.github/workflows/deploy-website.yml`, and the workflow can still be run manually from GitHub Actions when needed.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
