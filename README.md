@@ -63,3 +63,5 @@ Live parser QA environment overrides:
 - The public privacy URL is `https://mysticalg.github.io/AI-Workspace-Archive-Pad/privacy.html`.
 - The public support URL is `https://mysticalg.github.io/AI-Workspace-Archive-Pad/support.html`.
 - Website changes under `website/` now redeploy automatically via `.github/workflows/deploy-website.yml`, and the workflow can still be run manually from GitHub Actions when needed.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
